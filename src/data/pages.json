@@ -202,5 +202,28 @@
       "datePublished": "2026-11-12",
       "dateModified": "2026-11-15"
     }
+  },
+  "blog/ai-agents-for-small-businesses/index.html": {
+    "title": "AI Agents for Small Businesses: Uses, Costs & Control",
+    "description": "Learn how AI agents can help small businesses handle enquiries, appointments and daily tasks, what they cost, and which decisions need human approval.",
+    "type": "article",
+    "schemas": [],
+    "legacyRedirect": false,
+    "socialTitle": "AI Agents for Small Businesses: What Can They Actually Do—and What Should Humans Control?",
+    "socialImage": "/images/blog/ai-agents-small-businesses-social.png",
+    "socialImageAlt": "Illustration of AI connecting small-business enquiries, calendars and documents with a human approval checkpoint.",
+    "assets": [
+      "images/blog/ai-agents-small-businesses-cover.webp",
+      "images/blog/ai-agents-small-businesses-cover-640.webp",
+      "images/blog/ai-agents-small-businesses-social.png"
+    ],
+    "article": {
+      "headline": "AI Agents for Small Businesses: What Can They Actually Do—and What Should Humans Control?",
+      "author": "Salman Ali Aqdas",
+      "role": "Founder & CEO, RumiWare",
+      "category": "Artificial Intelligence & Business Automation",
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11"
+    }
   }
 }
